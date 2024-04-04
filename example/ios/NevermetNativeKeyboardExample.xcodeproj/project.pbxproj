@@ -469,6 +469,7 @@
 				DEVELOPMENT_TEAM = JGCU637CYB;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = NevermetNativeKeyboardExample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -496,6 +497,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = JGCU637CYB;
 				INFOPLIST_FILE = NevermetNativeKeyboardExample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

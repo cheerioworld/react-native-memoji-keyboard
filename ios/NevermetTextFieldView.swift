@@ -15,6 +15,7 @@ class NevermetMemojiTextField: UITextView {
   }
 }
 
+@available(iOS 13.0, *)
 extension NevermetTextFieldView {
   class Coordinator: NSObject, UITextViewDelegate {
     @Binding var image: UIImage
@@ -51,7 +52,7 @@ extension NevermetTextFieldView {
   }
 }
 
-
+@available(iOS 13.0, *)
 struct NevermetTextFieldView: UIViewRepresentable {
   @Binding private var image: UIImage
   @Binding private var imageChose: Bool
