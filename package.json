@@ -20,11 +20,7 @@
     "!android/gradle",
     "!android/gradlew",
     "!android/gradlew.bat",
-    "!android/local.properties",
-    "!**/__tests__",
-    "!**/__fixtures__",
-    "!**/__mocks__",
-    "!**/.*"
+    "!android/local.properties"
   ],
   "scripts": {
     "example": "yarn workspace nevermet-native-keyboard-example",
