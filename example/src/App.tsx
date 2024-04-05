@@ -16,7 +16,7 @@ export default function App() {
 
       {!base64 && (
         <NevermetNativeKeyboardView
-          onPressed={(e) => {
+          onImageChange={(e) => {
             setBase64(`data:image/png;base64,${e.nativeEvent.data}`);
           }}
           style={styles.box}

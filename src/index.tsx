@@ -12,7 +12,7 @@ const LINKING_ERROR =
   '- You are not using Expo Go\n';
 
 type NevermetNativeKeyboardProps = {
-  onPressed?: (event: any) => void;
+  onImageChange?: (event: any) => void;
   style: ViewStyle;
 };
 
