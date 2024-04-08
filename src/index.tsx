@@ -13,7 +13,7 @@ const LINKING_ERROR =
 
 type NevermetNativeKeyboardProps = {
   onImageChange?: (event: any) => void;
-  style: ViewStyle;
+  style?: ViewStyle;
 };
 
 const ComponentName = 'NevermetNativeKeyboardView';
