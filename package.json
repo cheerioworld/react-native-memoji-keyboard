@@ -1,6 +1,6 @@
 {
   "name": "nevermet-native-keyboard",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "nevermet-native-keyboard",
   "private": true,
   "main": "lib/commonjs/index",
