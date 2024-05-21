@@ -30,6 +30,7 @@
     "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
     "prepare": "bob build",
     "prepack": "yarn prepare",
+    "postinstall": "yarn prepare",
     "release": "release-it"
   },
   "keywords": [
